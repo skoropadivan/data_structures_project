@@ -1,0 +1,7 @@
+event_id,exchange,side,bid,ask
+FED_CUT_JAN,kalshi,YES,0.40,0.42
+FED_CUT_JAN,kalshi,NO,0.58,0.60
+BTC_100K,kalshi,YES,0.30,0.32
+BTC_100K,kalshi,NO,0.68,0.70
+RECESSION_27,kalshi,YES,0.20,0.22
+RECESSION_27,kalshi,NO,0.78,0.80

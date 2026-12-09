@@ -1,0 +1,7 @@
+event_id,exchange,side,bid,ask
+FED_CUT_JAN,polymarket,YES,0.47,0.48
+FED_CUT_JAN,polymarket,NO,0.52,0.53
+BTC_100K,polymarket,YES,0.30,0.31
+BTC_100K,polymarket,NO,0.69,0.70
+RECESSION_27,polymarket,YES,0.21,0.23
+RECESSION_27,polymarket,NO,0.77,0.79
